@@ -1,6 +1,6 @@
 <!-- 헤더 부분 - 색상 팔레트 적용 -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f5f3ed,100:0c2b4d&height=230&section=header&text=Hayden%20Shin&desc=Full-Stack%20Developer&descAlignY=65&descAlign=62&fontSize=55&fontColor=f5f3ed&fontAlignY=40&animation=twinkling" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f5f3ed,100:0c2b4d&height=230&section=header&text=Heidi%20Shin&desc=Full-Stack%20Developer&descAlignY=65&descAlign=62&fontSize=55&fontColor=f5f3ed&fontAlignY=40&animation=twinkling" />
 </div>
 
 <div align="center">
@@ -10,7 +10,7 @@
         <h2>
           About Me <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" /> 
         </h2>
-        <img width="85%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=0C2B4D&center=false&vCenter=true&multiline=true&repeat=true&width=500&height=100&lines=console.log(%22Hello%2C+I'm+Hayden!%22);%2F%2F+Full-Stack+Developer+with+passion+for+web;%2F%2F+and+cloud+architecture" alt="Code introduction" />
+        <img width="85%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=0C2B4D&center=false&vCenter=true&multiline=true&repeat=true&width=500&height=100&lines=console.log(%22Hello%2C+I'm+Heidi!%22);%2F%2F+Full-Stack+Developer+with+passion+for+web;%2F%2F+and+cloud+architecture" alt="Code introduction" />
         <div>
            Passionate about full-stack development and tackling challenging problems through code. </br>Currently refactoring a cryptocurrency trading simulator </br>and always eager to collaborate on innovative solutions that create meaningful impact.
           <br></br>
