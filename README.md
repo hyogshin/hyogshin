@@ -23,6 +23,16 @@ Since turning 18 I've lived in five countries, and I speak English, Korean, Chin
 
 <br>
 
+### Selected projects
+
+**Human CAPTCHA.** A webcam game that asks you to pull faces to prove you're human. I built it for the exe.dev winter hackathon in London, where it won first place. Built with React, TypeScript and MediaPipe.
+
+**[Kono](https://github.com/hyogshin/kono-client).** I led a team of five to build a crypto trading simulator on Upbit's live WebSocket feed, so people could practise with virtual money before risking their own. The promotion brought in **568 new users**, and the trading event peaked at **120 concurrent users**.
+
+**[HomieDummy](https://github.com/hyogshin/homiedummy-client).** I built a community app for people living abroad to talk to others doing the same. It runs on Node.js, Express and MariaDB, with GitHub Actions handling zero-downtime deployments.
+
+<br>
+
 ### Stack
 
 <picture>
@@ -37,27 +47,6 @@ Since turning 18 I've lived in five countries, and I speak English, Korean, Chin
   <b>Frontend</b>&nbsp;&nbsp;TypeScript · React · Vite · Tailwind CSS · Recharts<br>
   <b>Cloud</b>&nbsp;&nbsp;Azure (App Service, Entra ID, Microsoft Graph) · AWS (EC2, S3, CloudFront) · GitHub Actions · Nginx · Linux
 </p>
-
-<br>
-
-### Side projects
-
-<a href="https://github.com/hyogshin/kono-client">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=hyogshin&repo=kono-client&hide_border=true&description_lines_count=2&bg_color=161b22&title_color=f5f3ed&text_color=8b949e&icon_color=d6cec3">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=hyogshin&repo=kono-client&hide_border=true&description_lines_count=2&bg_color=f5f3ed&title_color=0c2b4d&text_color=4b5563&icon_color=0c2b4d">
-  </picture>
-</a>
-<a href="https://github.com/hyogshin/homiedummy-client">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=hyogshin&repo=homiedummy-client&hide_border=true&description_lines_count=2&bg_color=161b22&title_color=f5f3ed&text_color=8b949e&icon_color=d6cec3">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/pin/?username=hyogshin&repo=homiedummy-client&hide_border=true&description_lines_count=2&bg_color=f5f3ed&title_color=0c2b4d&text_color=4b5563&icon_color=0c2b4d">
-  </picture>
-</a>
-
-**Kono.** In Korea, young people were losing their savings to crypto, and some lost their lives over it. I led a team of five to build a trading simulator on Upbit's live WebSocket feed, so people could learn with virtual money before risking their own. We launched it: 600+ users joined our trading challenge and 120 came back daily. Many reviews said it was the first time they'd ever traded, and reading those made the whole project worth it.
-
-**HomieDummy.** Living abroad, I wanted a place to talk with other people doing the same, so I built one: a community app on Node/Express and MariaDB, with GitHub Actions handling zero-downtime deploys.
 
 <br>
 
