@@ -63,6 +63,7 @@ Since turning 18 I've lived in five countries, and I speak English, Korean, Chin
 
 ### Recognition
 
+**Joint 1st place**, [Let's Make Computers Fun: A Cozy Winter Hackathon](https://luma.com/exe-xnj5) (exe.dev, London) — Human CAPTCHA <sub>Dec 2026</sub><br>
 **Buddy Scheme Volunteer of the Year**, University of Sussex Students' Union <sub>May 2026</sub><br>
 **Joint 1st place**, Build the Future of Voice AI Hackathon by Fluxions <sub>Mar 2026</sub><br>
 **2nd place**, Kakao Tech Bootcamp Hackathon <sub>Mar 2025</sub><br>
